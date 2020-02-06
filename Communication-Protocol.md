@@ -1,0 +1,1 @@
+This page outlines the standard for sending messages between different implementations of DDB.
