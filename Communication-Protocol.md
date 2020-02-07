@@ -1,4 +1,3 @@
-## Contents
 * [Payload](#payload)
 * [Commands](#commands)
 * [Serialization](#serialization)
