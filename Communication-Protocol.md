@@ -1,3 +1,8 @@
+## Contents
+* [Payload](#payload)
+* [Commands](#commands)
+* [Serialization](#serialization)
+
 This page outlines the standard for sending messages between different implementations of DDB. Messages are case sensitive and should be sent as a JSON string with the form:
 
 ```
@@ -24,7 +29,7 @@ The payload object will take the form
 
 #### Note: Not all commands will need a "value" entry, only commands marked "NV" should check if the payload has "value".
 
-See the section on serialization (below) for information on how to serialize and de-serialize data.
+See the section on [serialization](#serialization) for information on how to serialize and de-serialize data.
 
 ## Commands
 ### insert (NV)
