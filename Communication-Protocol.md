@@ -26,12 +26,12 @@ The payload object will take the form
 }
 ```
 
-#### Note: Not all commands will need a "value" entry, only commands marked "NV" should check if the payload has "value".
+#### Note: Not all commands will need a "value" entry, only commands marked "Needs Value" should check if the payload has "value".
 
 See the section on [serialization](#serialization) for information on how to serialize and de-serialize data.
 
 ## Commands
-### insert (NV)
+### insert (Needs Value)
 Store a new key value pair
 
 ### get
@@ -43,10 +43,10 @@ Delete value at specified key
 ### find
 Check if specified key exists
 
-### update (NV)
+### update (Needs Value)
 Update the value of existing key
 
-### upsert (NV)
+### upsert (Needs Value)
 Update the value of key if it exists, create a new entry in the store if key does not exist
 
 ### clear
