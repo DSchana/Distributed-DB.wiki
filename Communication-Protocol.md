@@ -4,15 +4,21 @@
 
 This page outlines the standard for sending messages between different implementations of DDB. Messages are case sensitive and should be sent as a JSON string with the form:
 
+# Request JSON
+
 ```
 {
+    "id": <id>,
     "command": <command>,
     "payload": <payload>
 }
 ```
 
+## ID
+The ID is a randomly generated string that the client will use to match requests with resposnes
+
 ## Payload
-The payload can be either a single valid object or an array of valid objects. Single object implies the command is to be executed with the one object provided. An array of objects imply the command is to be executed, independently, on each valid object in the array.
+The payload can be either a single valid object or an array of valid objects. Single object implies the command is to be executed with the one object provided. An array of objects imply the command is to be executed, independently, on each valid object in the array
 
 The payload object will take the form
 ```
@@ -62,3 +68,50 @@ Primitive types include `int`, `float`, `char`, `string`, etc. These types shoul
 Ex.
 (int) 12 -> "12" \
 (float) 3.14 -> "3.14"
+
+# Response JSON
+
+```
+{
+    "id": <id>,
+    "return": [
+        {
+            "status": <return status 1>,
+            "value": <return value 1>
+        },
+        {
+            "status": <return status 2>,
+            "value": <return value 2>
+        },
+        ...
+    ]
+}
+```
+
+## ID
+The ID is the id of the request this is a response to
+
+## Return
+A list of return objects where the i-th return object corresponds to the i-th request object for request with matching ID
+
+## Status
+The status is a list of numbers indicating the outcome of the request
+
+The following http status codes implemented:
+
+* 200 OK
+* 204 OK with no return
+
+* 404 Not found
+* 408 Request Timeout
+
+## Value
+The return is a list of values returned by the request command
+
+The following are the expected return types for specified commands:
+
+### get
+String serialized object stored at the specified key
+
+### count
+Number of elements stored in data structure
