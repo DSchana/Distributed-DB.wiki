@@ -88,6 +88,15 @@ Ex.
 }
 ```
 
+If the request JSON is not valid according to this document, the reponse JSON will look like the following:
+
+```
+{
+    "id": <id if avaliable>,
+    "status": 400
+}
+```
+
 ## ID
 The ID is the id of the request this is a response to
 
@@ -102,7 +111,6 @@ The following http status codes implemented:
 * 200 OK
 * 204 OK with no return
 
-* 400 Bad request
 * 404 Not found
 * 408 Request timeout
 
