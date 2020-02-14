@@ -102,8 +102,9 @@ The following http status codes implemented:
 * 200 OK
 * 204 OK with no return
 
+* 400 Bad request
 * 404 Not found
-* 408 Request Timeout
+* 408 Request timeout
 
 ## Value
 The return is a list of values returned by the request command
