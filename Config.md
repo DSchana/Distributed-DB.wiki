@@ -1,0 +1,1 @@
+This page outlines the requirements for the config file used by DDB.
