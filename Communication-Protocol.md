@@ -5,7 +5,6 @@
 This page outlines the standard for sending messages between different implementations of DDB. Messages are case sensitive and should be sent as a JSON string with the form:
 
 # Request JSON
-
 ```
 {
     "id": <id>,
@@ -70,7 +69,6 @@ Ex.
 (float) 3.14 -> "3.14"
 
 # Response JSON
-
 ```
 {
     "id": <id>,
