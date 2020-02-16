@@ -17,16 +17,19 @@ This page outlines the standard for sending messages between different implement
 The ID is a randomly generated string that the client will use to match requests with resposnes
 
 ## Payload
-The payload can be either a single valid object or an array of valid objects. Single object implies the command is to be executed with the one object provided. An array of objects imply the command is to be executed, independently, on each valid object in the array
+The payload is an array of valid objects. An array of objects imply the command is to be executed, independently, on each valid object in the array
 
 The payload object will take the form
 ```
 {
     ...
-    "payload": {
-        "key": <key of value>
-        "value": <object to store serialized to a string>
-    }
+    "payload": [
+        {
+            "key": <key of value>
+            "value": <object to store serialized to a string>
+        },
+        ...
+    ]
     ...
 }
 ```
