@@ -89,17 +89,17 @@ Ex.
 }
 ```
 
-If the request JSON is not valid according to this document, the reponse JSON will look like the following:
+If the request JSON is not valid according to this document, the response JSON will look like the following:
 
 ```
 {
-    "id": <id if avaliable>,
+    "id": <id if available>,
     "status": 400
 }
 ```
 
 ## ID
-The ID is the id assigned to the device to identify data stored by that device. The id should be a random base64 string of length 100. This id will be stored in the config file. The generation and setup of this id will be outlined in the [Network Discovery Protocol](https://github.com/DSchana/Distributed-DB/wiki/Network-Discovery-Protocol) document.
+The ID is the id of the request this is a response to
 
 ## Return
 A list of return objects where the i-th return object corresponds to the i-th request object for request with matching ID
@@ -107,7 +107,7 @@ A list of return objects where the i-th return object corresponds to the i-th re
 ## Status
 The status is a list of numbers indicating the outcome of the request
 
-The following http status codes implemented:
+The following status codes implemented:
 
 * 200 OK
 * 204 OK with no return
