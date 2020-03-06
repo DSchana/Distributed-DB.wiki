@@ -14,7 +14,7 @@ This page outlines the standard for sending messages between different implement
 ```
 
 ## ID
-The ID is a randomly generated string that the client will use to match requests with resposnes
+The ID is the id assigned to the device to identify data stored by that device. The id should be a random base64 string of length 100. This id will be stored in the config file. The generation and setup of this id will be outlined in the [Network Discovery Protocol](https://github.com/DSchana/Distributed-DB/wiki/Network-Discovery-Protocol) document.
 
 ## Payload
 The payload is an array of valid objects. An array of objects imply the command is to be executed, independently, on each valid object in the array
@@ -99,7 +99,7 @@ If the request JSON is not valid according to this document, the reponse JSON wi
 ```
 
 ## ID
-The ID is the id assigned to the device to identify data stored by that device. The id should be a random base64 string of length 100. This id will be stored in the config file. The generation and setup of this id will be outlined in the network discovery protocol page.
+The ID is the id assigned to the device to identify data stored by that device. The id should be a random base64 string of length 100. This id will be stored in the config file. The generation and setup of this id will be outlined in the [Network Discovery Protocol](https://github.com/DSchana/Distributed-DB/wiki/Network-Discovery-Protocol) document.
 
 ## Return
 A list of return objects where the i-th return object corresponds to the i-th request object for request with matching ID
