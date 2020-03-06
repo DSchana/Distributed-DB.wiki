@@ -99,7 +99,7 @@ If the request JSON is not valid according to this document, the reponse JSON wi
 ```
 
 ## ID
-The ID is the id of the request this is a response to
+The ID is the id assigned to the device to identify data stored by that device. The id should be a random base64 string of length 100. This id will be stored in the config file. The generation and setup of this id will be outlined in the network discovery protocol page.
 
 ## Return
 A list of return objects where the i-th return object corresponds to the i-th request object for request with matching ID
