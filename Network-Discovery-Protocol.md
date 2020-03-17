@@ -1,7 +1,7 @@
 This document will outline the protocol to find and connect to the network.
 
 # Initialization
-When a new, first time instance of DDB is launched, it should try to send a greeting message to all avaliable IPs on port 8061. If an IP is hit where an instance of DDB exists, that instance will respond and confirm the greeting. The new instnace should take note of all IPs where another instance DDB exists.
+When a new, first time instance of DDB is launched, it should try to send a greeting message to all avaliable IPs on the same port this instance of DDB. If an IP is hit where an instance of DDB exists, that instance will respond and confirm the greeting. The new instnace should take note of all IPs where another instance DDB exists.
 
 ## Greeting Message
 The greeting message will be a short JSON.
