@@ -1,7 +1,8 @@
 This document will outline the protocol to find and connect to the network.
 
 # Initialization
-When a new, first time instance of DDB is launched, it should try to send a greeting message to all avaliable IPs on the same port this instance of DDB. If an IP is hit where an instance of DDB exists, that instance will respond and confirm the greeting. The new instnace should take note of all IPs where another instance DDB exists.
+When an instance of DDB comes online, it should scan the devices on the router by sending a greeting message to all avaliable IPs on the same port of this of DDB.
+If an IP is hit where an instance of DDB exists, that instance will respond and confirm the greeting. The new instnace should take note of all IPs where another instance DDB exists.
 
 ## Greeting Message
 The greeting message will be a short JSON.
@@ -10,7 +11,7 @@ The greeting message will be a short JSON.
 {
     "command": "greetings",
     "name": <Unique name>,
-    "ip": <New instance IPi>
+    "ip": <New instance IP>
 }
 ```
 
@@ -21,7 +22,7 @@ The response to the greeting will be an equally short JSON.
 {
     "command": "and to you",
     "name": <Unique name>,
-    "ip": <Old instance IP>
+    "ip": <Old instance IP>,
 }
 ```
 
