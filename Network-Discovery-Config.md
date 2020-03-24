@@ -3,6 +3,7 @@ This page outlines the requirements for the network-discovery config file used b
 # Config JSON
 ```
 {
+    "name": <Unique name of this device>
     "devices": [
         {
             "name": <Unique name>,
