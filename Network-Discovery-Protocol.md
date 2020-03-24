@@ -30,9 +30,9 @@ The response to the greeting will be an equally short JSON.
 The new instance will then take all the responding IPs and store them so it knows who else is part of the network. The existing instances of DDB should also take note of the new instance's IP to expand their knowledge of the network.
 
 # Deinitialization
-When an instance of DDB is expected to go down, it should send a farewell message to every known node in the network to inform them of it's passing. Those nodes will then have the opportunity to acknowledge the farewell and pay their respects. While it won't be recieved since the dying node will probably have died, it is only courteous.
+When an instance of DDB is expected to go down, it should send a farewell message to every known node in the network to inform them of it's passing. Those nodes will then have the opportunity to acknowledge the farewell and pay their respects. While it won't be received since the dying node will probably have died, it is only courteous.
 
-## Fareweall Message
+## Farewell Message
 ```
 {
     "command": "farewell",
@@ -42,7 +42,7 @@ When an instance of DDB is expected to go down, it should send a farewell messag
 
 # Crashing
 Nodes in the network may crash. Since crashing in computers happens very quickly, the crashing node won't really have time to tell the rest of the network its going down; the responsibility will fall on the rest of the network to know about fallen comrades.\
-To accomplish this, every 3 min of inactivity, a "checking of the vitals" pulse is to be sent to all the nodes on the known nodes list. When a node recieves one of these vital checks, it should respond with a "im not dead yet, piss off" message.
+To accomplish this, every 3 min of inactivity, a "checking of the vitals" pulse is to be sent to all the nodes on the known nodes list. When a node receives one of these vital checks, it should respond with a "im not dead yet, piss off" message.
 
 ## Vital Check
 ```
