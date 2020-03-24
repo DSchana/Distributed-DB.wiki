@@ -14,7 +14,7 @@ This page outlines the requirements for the network-discovery config file used b
 ```
 
 ## Name
-Unique name of device. The names are generated as random strings of any length (preferably >= 20 characters) using the base 64 alphabet.
+Unique name of the device. The names are generated as random strings of any length (preferably >= 60 characters) using the base 64 alphabet.
 
 ## IP
 Last known IP of the device.
