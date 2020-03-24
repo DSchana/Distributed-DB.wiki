@@ -3,6 +3,7 @@ This document will outline the protocol to find and connect to the network.
 # Initialization
 When an instance of DDB comes online, it should scan the devices on the router by sending a greeting message to all avaliable IPs on the same port of this of DDB.
 If an IP is hit where an instance of DDB exists, that instance will respond and confirm the greeting. The new instnace should take note of all IPs where another instance DDB exists.
+See network discorvery config for the structure of the network config file.
 
 ## Greeting Message
 The greeting message will be a short JSON.
