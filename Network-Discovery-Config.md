@@ -4,6 +4,7 @@ This page outlines the requirements for the network-discovery config file used b
 ```
 {
     "name": <Unique name of this device>
+    "maxDevices": <Number of max devices this device can know>
     "devices": [
         {
             "name": <Unique name>,
